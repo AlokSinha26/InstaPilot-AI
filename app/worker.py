@@ -18,7 +18,7 @@ celery_app.conf.update(
         # This only enqueues a pipeline tick. It does not publish automatically.
         "content-pipeline-tick-every-4-hours": {
             "task": "app.tasks.pipeline_tick",
-            "schedule": crontabhminute=0, hour="0,4,8,12,16,20"),
+            "schedule": crontab(minute=0, hour="0,4,8,12,16,20"),
         }
     },
 )
